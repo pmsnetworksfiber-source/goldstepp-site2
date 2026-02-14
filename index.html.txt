@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GOLD STEPP - Ladies Shoes: Heels & Sandals in Karachi</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>??</text></svg>"> <!-- Simple shoe icon -->
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">GOLD STEPP</div>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#products">Products</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="home" class="hero">
+        <h1>Welcome to GOLD STEPP</h1>
+        <p>Elegant ladies shoes: Heels and sandals for every occasion. Shop online and order via WhatsApp. Cash on Delivery in Karachi!</p>
+        <a href="#products" class="btn">Browse Products</a>
+    </section>
+
+    <section id="products" class="products">
+        <h2>Our Collection</h2>
+        <p>All prices in PKR. Delivery charges: PKR 200 in Karachi. COD available.</p>
+        <div class="product-grid">
+            <div class="product">
+                <img src="shoe1.jpg" alt="Gold Heels">
+                <h3>Gold Heels</h3>
+                <p>Stylish gold heels for parties. Sizes: 6-10.</p>
+                <p class="price">PKR 1500</p>
+                <a href="https://wa.me/923XXXXXXXXX?text=Hi%20GOLD%20STEPP,%20I'd%20like%20to%20order%20Gold%20Heels%20(size%20[your%20size]).%20COD%20in%20Karachi." class="whatsapp-btn">Order via WhatsApp</a>
+            </div>
+            <div class="product">
+                <img src="shoe2.jpg" alt="Black Sandals">
+                <h3>Black Sandals</h3>
+                <p>Comfortable black sandals for daily wear. Sizes: 6-10.</p>
+                <p class="price">PKR 1200</p>
+                <a href="https://wa.me/923XXXXXXXXX?text=Hi%20GOLD%20STEPP,%20I'd%20like%20to%20order%20Black%20Sandals%20(size%20[your%20size]).%20COD%20in%20Karachi." class="whatsapp-btn">Order via WhatsApp</a>
+            </div>
+            <div class="product">
+                <img src="shoe3.jpg" alt="Red Heels">
+                <h3>Red Heels</h3>
+                <p>Bold red heels for confidence. Sizes: 6-10.</p>
+                <p class="price">PKR 1600</p>
+                <a href="https://wa.me/923XXXXXXXXX?text=Hi%20GOLD%20STEPP,%20I'd%20like%20to%20order%20Red%20Heels%20(size%20[your%20size]).%20COD%20in%20Karachi." class="whatsapp-btn">Order via WhatsApp</a>
+            </div>
+            <!-- Add more products here by copying the above <div class="product"> block -->
+        </div>
+    </section>
+
+    <section id="about" class="about">
+        <h2>About GOLD STEPP</h2>
+        <p>We specialize in high-quality ladies shoes – heels and sandals – delivered right to your door in Karachi. Easy ordering via WhatsApp, with Cash on Delivery and affordable delivery charges.</p>
+    </section>
+
+    <section id="contact" class="contact">
+        <h2>Contact Us</h2>
+        <p>Have questions? Order via WhatsApp or call us.</p>
+        <a href="https://wa.me/923XXXXXXXXX?text=Hi%20GOLD%20STEPP,%20I%20have%20a%20question%20about%20your%20shoes." class="whatsapp-btn">Message on WhatsApp</a>
+        <p>Phone: +92 300 1234567 (replace with your number)</p>
+        <p>Email: info@goldstepp.pk</p>
+    </section>
+
+    <footer>
+        <p>&copy; 2023 GOLD STEPP. All rights reserved. COD in Karachi only.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
